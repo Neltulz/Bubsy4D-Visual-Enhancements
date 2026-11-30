@@ -1,0 +1,18 @@
+**/bin/
+**/obj/
+**/*.log
+**/*.dmp
+**/ReShadeCache/
+/package/BepInEx/core/
+/package/BepInEx/interop/
+/package/BepInEx/unity-libs/
+/package/BepInEx/cache/
+/package/dotnet/
+# Third-party DLLs are included in the installation ZIP, not loose Git files.
+/package/winhttp.dll
+/package/dxgi.dll
+/package/ReShade64.dll
+/package/renodx-unityengine.addon64
+/package/fakenvapi.dll
+/.vs/
+/.vscode/
